@@ -1,6 +1,6 @@
 cask "cachecue" do
-  version "1.4.0"
-  sha256 "a5d35a8d34aa47f7a27273d12ceef04efa808c881fcae612b63b152f2cd19e7b"
+  version "1.5.0"
+  sha256 "33655b84836624e1be895c0f47941e5d1ef5a4d0e3fb3e8df90b9c9ffd260098"
 
   url "https://github.com/elvisli999/CacheCue/releases/download/v#{version}/CacheCue_#{version}.dmg",
       verified: "github.com/elvisli999/CacheCue/"
